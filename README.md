@@ -16,6 +16,21 @@ Alongside that I build for the web and for mobile, and I bring over four years o
 
 <img src="assets/marquee.svg" alt="Machine Learning, Web Development, App Development, Graphic Design, Photography, Video Editing" width="100%">
 
+<h2><img src="assets/h-ml.svg" alt="Why Machine Learning" width="100%"></h2>
+
+Machine learning is the part of my degree I most want to grow into. What pulls me in is the whole path, not just the model at the end: finding data, cleaning it until it can be trusted, looking at it hard enough to know what it's saying, and only then asking a model to learn from it. Computer vision interests me most, because it connects to how I already work. After years of designing and photographing, teaching a machine to see feels like the other side of the same craft.
+
+Here is what I've actually practiced so far, all in [my data science repo](https://github.com/RAFAELSFIX10SMBR/datascience-portofolio):
+
+- **Collecting data.** Scrapers built with BeautifulSoup and Selenium, including a match importer for DBL game results.
+- **Cleaning and exploring.** Filling missing values with group medians and modes, removing duplicates and fixing data types, then univariate and bivariate plots to see how teams, scores and winners relate (DBL Predictor).
+- **Classic machine learning.** End-to-end scikit-learn pipelines with imputing, one-hot encoding and scaling, comparing a dummy baseline against logistic regression, decision tree and random forest, judged with cross-validation, F1 and confusion matrices. I used this on airline satisfaction and fuel price data, and saved trained models with joblib.
+- **Deep learning and computer vision.** A challenge notebook comparing an MLP against a CNN on CIFAR-10 with TensorFlow.
+- **Text.** The start of a spam email classifier, with NLTK stopwords and a TensorFlow tokenizer.
+- **Applied AI.** A first prototype app built on the Gemini API in Study Jam #5.
+
+Next I want to take these notebooks further: more complete modeling in the unfinished ones, and more computer vision. My design background helps there, because I care that results are shown clearly and honestly.
+
 <h2><img src="assets/h-make.svg" alt="What Can I Make for You" width="100%"></h2>
 
 From data to design. I work with data through cleaning, exploration, preprocessing and modeling, build web pages with HTML, CSS, PHP, SQL and Laravel, and put together basic Android apps in Flutter. On the creative side I make visual identities from scratch (guidebook covers, ID cards, lanyards and reveal feeds in Figma and Canva) plus event photography and teaser videos edited in Premiere Pro and CapCut. What ties it together is consistency: colors, typography and tone unified across every piece, so the result feels like one brand.
@@ -69,7 +84,7 @@ Creative work for Jambore Rohani, Paskah UB and WE CUP FILKOM: reveal feeds, ID 
 <h2><img src="assets/h-portfolio.svg" alt="Portfolio" width="100%"></h2>
 
 **[Data Analytics](https://github.com/RAFAELSFIX10SMBR/datascience-portofolio)**
-Jupyter notebooks on machine learning: a spam email classifier (PortoML01), fuel prediction (PortoML02), the DBL Predictor, and the Study Jam notebooks from GDGOC and DCN UB.
+Jupyter notebooks on machine learning: DBL game-result cleaning and analysis, fuel station and price data (PortoML02), a spam email classifier (PortoML01), and the Study Jam challenges from GDGOC (chapters 1 to 4 and the Gemini API) and DCN UB (Python for data science).
 
 **[Web Development](https://github.com/RAFAELSFIX10SMBR?tab=repositories)**
 Web projects and coursework, in my repositories.

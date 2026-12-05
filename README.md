@@ -92,6 +92,18 @@ Web projects and coursework, in my repositories.
 **Graphic Design**, coming soon
 Feeds, identities, photography and teaser videos.
 
+<h2><img src="assets/h-github.svg" alt="On GitHub" width="100%"></h2>
+
+<img src="assets/gh-overview.svg" alt="Live GitHub numbers: repositories, stars, followers, contributions in the last year, and top languages by repository" width="100%">
+
+<img src="assets/gh-activity.svg" alt="Contribution calendar for the last year" width="100%">
+
+<img src="assets/gh-repos.svg" alt="Featured repositories" width="100%">
+
+<!-- pinned:start -->
+[datascience-portofolio](https://github.com/RAFAELSFIX10SMBR/datascience-portofolio) · [portfolio-prototype](https://github.com/RAFAELSFIX10SMBR/portfolio-prototype)
+<!-- pinned:end -->
+
 <h2><img src="assets/h-contact.svg" alt="Let's Work Together" width="100%"></h2>
 
 [m.bayu1405@gmail.com](mailto:m.bayu1405@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rafael-mahesa-bayu-raditya-683356371/) · [GitHub](https://github.com/RAFAELSFIX10SMBR) · [@rafaellmahesaa](https://www.instagram.com/rafaellmahesaa/)
